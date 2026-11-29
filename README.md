@@ -1,70 +1,114 @@
-# 👨‍🚀 Mission Log: Mayank Sharma
-**Cyber Security Enthusiast | Kotlin Developer | Aspiring IAF Officer**
-
 <div align="center">
-  <img src="https://img.shields.io/badge/AFA_Bound-Candidate-blue?style=for-the-badge&logo=airbus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Rank-Pre--Final_Year_AKGEC-red?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Focus-Cyber_&_Aerospace-black?style=for-the-badge&logo=spacex&logoColor=white" />
+
+# Hi, I'm Mayank Sharma 👋
+
+### Security Engineer in the making · I build tools that detect attacks, not just slides about them
+
+**B.Tech CSE (final year) · AKGEC Ghaziabad · Delhi NCR**
+
+[![Email](https://img.shields.io/badge/Email-mayanksh784%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mayanksh784@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mayank%20Sharma-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/mayank-sharma-b0696131a)
+![Open to work](https://img.shields.io/badge/Open%20to-2027%20Full--time%20Roles-2ea44f?style=flat-square)
+
 </div>
 
 ---
 
-### 📡 System Overview
-> *"Aiming for the stars, while securing the ground."*
+## 🧭 About me
 
-I am a 3rd-year B.Tech student and a hybrid athlete, balancing the rigors of engineering with the discipline required for the **Armed Forces**. My technical orbit revolves around **Cyber Security**, **Cloud Computing**, and **Mobile App Development**.
-
-- 🛠️ **Current Project:** Building the `SSB-Prep-App` (Kotlin) to help candidates ace the selection process.
-- 🛡️ **Recent Deployment:** `SOC-Investigation-Lab` - A Dockerized environment for real-time attack simulation.
-- 🎯 **Target:** Clearing CDSE/AFCAT 2026 to earn my wings at the Air Force Academy (AFA).
-- ⚡ **Fun Fact:** I enjoy building systems just to break them—bugs are just unplanned features waiting for a patch.
+- 🛡️ I work at the point where **security meets software**: detection engineering, SIEM pipelines, and the security of AI agents.
+- 🔬 I measure what I build. My projects come with benchmarks, false-positive rates and error analysis, not just a demo.
+- 🎯 **Looking for:** Security Engineer · SOC / Detection Engineer · Cloud Security · Backend (Python) roles.
+- 🏃 Off-screen: hybrid athlete, and Youth Officer at **Pawzz Foundation** (fundraising and team lead).
 
 ---
 
-### 🛠️ Tech Stack & Arsenal
+## 🚀 Featured projects
 
-| Category | Tools & Technologies |
-| :--- | :--- |
-| **Cyber Ops** | `Splunk`, `Kali Linux`, `Wireshark`, `Nmap`, `Metasploit`, `Vulnerability Scanning` |
-| **Mobile & Web** | `Kotlin`, `JavaScript`, `React.js`, `Node.js`, `HTML5/CSS3` |
-| **Programming** | `Python`, `C++`, `C`, `TypeScript` |
-| **Infrastructure** | `Docker`, `AWS`, `GCP`, `Linux System Admin`, `Agile` |
+### 🔐 [AgentGate](https://github.com/mayanksharma7804/Agent-Gate): a runtime security gateway for AI agents (MCP)
+A proxy between an AI agent (Claude Desktop, Cursor, VS Code) and its MCP tool servers. It checks every JSON-RPC message, blocks attacks, and sends structured audit events to **Splunk**.
+
+- Detects **tool poisoning, rug pulls, invisible-Unicode injection, SSRF, command injection, secret leaks**, and data exfiltration across tool calls (using taint tracking), all mapped to the **OWASP MCP Top 10**
+- Built **AgentGate-Bench**: 60 attack cases plus 112 benign cases from **42 real MCP servers (709 tools)**
+- **77% recall · 5% false-positive rate · 0.26 ms p95 added latency**, measured on a frozen test split
+- On the same cases it caught **23/31** tool-definition attacks, compared with **6/31** for Cisco's MCP Scanner
+- Splunk dashboard with correlation rules, Sigma → SPL detections, CI on Linux + Windows, and a PyPI release pipeline
+
+`Python` `MCP` `Splunk` `pySigma` `ONNX` `pytest` `GitHub Actions`
+
+### 🧠 [FedGuard](https://github.com/mayanksharma7804/FedGuard01): privacy-preserving, attack-resistant federated intrusion detection *(final-year team project)*
+Organisations train one shared intrusion-detection model **without sharing raw network data**. FedGuard is a new aggregation method that can tell differential-privacy noise apart from malicious updates.
+
+- CNN-LSTM model trained on **NF-UNSW-NB15-v2** (104K network flows, 10 traffic classes)
+- DP-SGD with per-client privacy accounting (ε ∈ {1, 3, 8}), tested against sign-flip and poisoning attackers
+- The AutoGM baseline sidelines **27–40% of honest clients**; FedGuard sidelines **at most 10%**, at the same accuracy
+- **144 experiment runs** across laptops and Kaggle GPUs, with seeds and configs recorded so every result can be reproduced
+
+`PyTorch` `Flower` `Opacus` `Differential Privacy` `Federated Learning`
+
+### 🧪 [EZBI](https://github.com/mayanksharma7804/EZBI): Ephemeral Zero-Trust Browser Isolation
+A Chrome extension that opens untrusted links in a **throwaway Docker container** and streams only the pixels back to you. When you close the tab, the container is destroyed, so malware and session hijacking never reach your machine.
+
+`FastAPI` `Docker` `Chromium` `noVNC` `Chrome Extension`
+
+### 🕵️ [SOC Investigation Lab](https://github.com/mayanksharma7804/SOC-Investigation): attack simulation and detection in Splunk
+A Docker lab with an attacker machine and a victim machine. It runs reconnaissance, an SSH brute-force attack and a reverse shell, sends victim telemetry to **Splunk** via Rsyslog, and detects each stage with SPL queries.
+
+`Docker` `Splunk` `Rsyslog` `Python` `Bash`
+
+### 🚦 [Smart Traffic Management System](https://github.com/mayanksharma7804/Smart-Traffic) · [Live site ↗](https://smart-traffic-29aef.web.app/)
+A traffic-monitoring web platform for Ghaziabad with live maps, analytics and an admin panel, hosted on Firebase.
+
+`JavaScript` `Firebase` `Leaflet` `Chart.js`
 
 ---
 
-### 🚀 Strategic Missions (Featured Projects)
+## 🛠️ Tech I use
 
-#### [SSB-Prep-App](https://github.com/mayanksharma7804/SSB-Prep-App)
-An Android application written in **Kotlin** designed to streamline SSB preparation. It incorporates UI/UX principles to provide a structured path for defense aspirants.
+**Security**
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white)
+![Sigma](https://img.shields.io/badge/Sigma%20Rules-4B32C3?style=flat-square)
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-0E83CD?style=flat-square)
+![OWASP](https://img.shields.io/badge/OWASP-000000?style=flat-square&logo=owasp&logoColor=white)
 
-#### [SOC-Investigation Lab](https://github.com/mayanksharma7804/SOC-Investigation)
-A comprehensive security lab using **Docker** and **Splunk**. It simulates Network Reconnaissance and Brute Force attacks, providing telemetry via Rsyslog for real-time detection.
+**Languages**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
-#### [EZBI](https://github.com/mayanksharma7804/EZBI)
-A Python-based business intelligence tool aimed at simplifying data visualization and analysis.
+**Backend, ML & infrastructure**
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 
 ---
 
-### 🏅 Certifications & Intel
-* **Cybersecurity:** NullClass Intern, Cisco Networking Academy, Infosys Certified Ethical Hacker.
-* **Engineering:** EA Software Engineering Simulation, Verizon Cloud Computing Engineer.
-* **Leadership:** Youth Officer at Pawzz Foundation (Fundraising & Team Management).
+## 🔭 Currently building
+
+- 📱 **SSB-Prep-App**: an Android app (Kotlin, Jetpack Compose) for defence aspirants, with timed WAT, SRT, TAT and OIR practice
+- 📏 **AgentGate v0.1**: a held-out red-team attack set and a public PyPI release
 
 ---
 
-### 📊 Combat Statistics
-<div align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=mayanksharma7804&show_icons=true&theme=tokyonight" height="170px" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mayanksharma7804&layout=compact&theme=tokyonight" height="170px" />
-</div>
+## 📜 Certifications
+
+**Infosys:** Certified Ethical Hacker · Cyber Security & Applied Ethical Hacking  
+**Cisco Networking Academy:** Introduction to Cybersecurity  
+**Job simulations:** Verizon Cloud Computing Engineer · EA Software Engineering  
+**Internship:** Cyber Security Intern at NullClass
 
 ---
-
-### 📞 Ground Control
-* **Email:** [mayanksh784@gmail.com](mailto:mayanksh784@gmail.com)
-* **LinkedIn:** [in/mayank-sharma-b0696131a](https://linkedin.com/in/mayank-sharma-b0696131a)
-* **Training Grounds:** Ghaziabad / Delhi-NCR
 
 <div align="center">
-  <sub>This profile is secured with 256-bit passion and a drive for national service.</sub>
+
+**Have a role in security or backend engineering? I'd love to talk. [mayanksh784@gmail.com](mailto:mayanksh784@gmail.com)**
+
 </div>
