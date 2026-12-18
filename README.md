@@ -97,7 +97,6 @@ Final-year Computer Science student · Delhi NCR, India
 ## 🌱 Beyond the projects
 
 - 🎓 **Trained in** ethical hacking and network security, through an internship at NullClass and courses from Infosys and Cisco.
-- 🎖️ **Recommended twice** by the Services Selection Board, for pilot roles in the Indian Air Force and Navy. That experience shaped SSB Prep.
 - 🐾 **Youth Officer** at Pawzz Foundation, where I help with fundraising and tech.
 
 <br>
